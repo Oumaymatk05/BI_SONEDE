@@ -2,13 +2,18 @@
 <BuildLog xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <ProjectInfo>
     <Name>ETL_SONEDE_SourcesExternes</Name>
-    <LastWriteTime>2026-11-24T20:54:32.9174232Z</LastWriteTime>
+    <LastWriteTime>2026-11-30T21:30:30.6280845Z</LastWriteTime>
     <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
   </ProjectInfo>
   <LastBuildInfos>
     <ProjectBuildItemInfo>
-      <Name>Package.dtsx</Name>
-      <LastWriteTime>2026-11-24T20:54:25.1346212Z</LastWriteTime>
+      <Name>Load_Fact_Desserte.dtsx</Name>
+      <LastWriteTime>2026-11-30T22:29:36.1095751Z</LastWriteTime>
+      <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
+    </ProjectBuildItemInfo>
+    <ProjectBuildItemInfo>
+      <Name>Load_Dim_Pluviometrie.dtsx</Name>
+      <LastWriteTime>2026-11-30T22:36:08.8034109Z</LastWriteTime>
       <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
     </ProjectBuildItemInfo>
   </LastBuildInfos>
